@@ -1,0 +1,90 @@
+
+
+             remove duplicate values from set of values 
+
+
+package soft;
+
+import java.util.HashSet;
+import java.util.Set;
+
+public class Collection {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+	    Set<String> list = new HashSet<String>();
+		list.add("sasi");
+		list.add("sakthi");
+		list.add("sai");
+		list.add("sasi");
+		list.remove("sasi");
+		for(Object ai:list) {
+			
+		System.out.println(ai);
+		}
+		
+
+	}
+
+}
+-----------------------------------------------------------------
+
+
+
+       print map <String,Integer> key in String type and Values 
+
+
+package soft;
+
+
+import java.util.HashMap;
+import java.util.Map;
+
+
+
+public class Collection {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+	    Map<Integer,String> map = new HashMap<>();
+		map.put(4,"sasi");
+		map.put(7,"sakthi");
+		map.put(8,"sai");
+		
+		
+		
+			
+		System.out.println(map.get(4));
+		}
+		
+
+	}
+
+-------------------------------------------------------------
+
+
+                duplicate value and print in order
+
+
+
+package soft;
+
+import java.util.LinkedList;
+import java.util.List;
+
+public class Collection {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+	    List<Integer> list = new LinkedList<Integer>();
+		list.add(4);
+		list.add(7);
+		list.add(8);
+		list.add(4);
+		for(Object si:list) {
+			System.out.println(si);
+		}
+	}
+}
+
+-------------------------------------------------------------
